@@ -1,0 +1,6 @@
+# Dados pessoais nunca entram no repositório
+briefing*.md
+carga*.json
+dados*.json
+*.backup.json
+node_modules/
